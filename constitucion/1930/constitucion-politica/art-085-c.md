@@ -1,8 +1,5 @@
-(REFORMADA SU DENOMINACIÓN [N. DE E. ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA], P.O. 30 DE ABRIL DE 2014)
-CAPITULO VI
-DE LA PROTECCION DE LOS DERECHOS HUMANOS Y SUS GARANTIAS
-(ADICIONADO, P.O. 30 DE ABRIL DE 2014)
-Artículo 85-C.- La protección de los Derechos Humanos y sus garantías, así como la educación, difusión y promoción de una cultura de conocimiento y respeto de los mismos, son políticas prioritarias en el Estado de Morelos. En consecuencia, todas las autoridades y servidores públicos, Estatales o Municipales, particulares y organizaciones de la sociedad civil, en el ámbito de sus respectivas responsabilidades, estarán obligados a promover, respetar, proteger, realizar y reparar los derechos humanos.
-La interpretación de todas las normas que contengan Derechos Humanos y sus garantías, se interpretarán de conformidad con la Constitución Política de los Estados Unidos Mexicanos y con los Tratados Internacionales de la materia, favoreciendo en todo tiempo a las personas la protección más amplia.
-Cuando se presenten dos o más interpretaciones posibles de alguna norma de derechos humanos y sus garantías, se deberá preferir aquella que proteja con mayor eficacia a los titulares del derecho en cuestión o bien aquella que amplíe la esfera jurídicamente protegida por el mismo derecho.
-Ninguna Ley, Reglamento o cualquier otra norma, ya sea de carácter Estatal o Municipal, puede ser interpretada en el sentido de permitir, suprimir, limitar, excluir o coartar el goce y ejercicio de los derechos humanos, se debe optar por el sentido más favorable a la persona y atendiendo a su progresividad.
+(ADICIONADO CON EL ARTICULO QUE LO INTEGRA, P.O. 3 DE JUNIO DE 1992)
+CAPITULO VI.
+DE LA PROTECCION DE LOS DERECHOS HUMANOS.
+(ADICIONADO, P.O. 3 DE JUNIO DE 1992)
+Artículo 85-C.- El Congreso del Estado establecerá un organismo autónomo de protección de los derechos humanos que otorga el orden jurídico mexicano, que conocerá de quejas en contra de actos u omisiones de naturaleza administrativa provenientes de cualquier autoridad o servidor público, con excepción del Poder Judicial del Estado, que violen estos derechos. Formulará recomendaciones públicas autónomas, no vinculatorias así como denuncias y quejas ante las autoridades respectivas. Este organismo no será competente tratándose de asuntos electorales, laborales y jurisdiccionales. En los términos del artículo 102, apartado B., de la Constitución Federal, el organismo que establezca el Congreso de la Unión conocerá de las Inconformidades que se presenten en relación con las recomendaciones, acuerdos u omisiones del organismo estatal.
