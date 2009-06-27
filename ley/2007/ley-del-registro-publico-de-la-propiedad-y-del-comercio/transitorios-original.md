@@ -17,4 +17,3 @@ RÚBRICAS.
 Por tanto mando se imprima, publique circule y se le dé el debido cumplimiento.
 Dado en la Residencia del Poder Ejecutivo en la Ciudad de Cuernavaca, Capital del Estado de Morelos, a los veintiséis días del mes de Noviembre de dos mil siete. "SUFRAGIO EFECTIVO. NO REELECCIÓN". GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS DR. MARCO ANTONIO ADAME CASTILLO SECRETARIO DE GOBIERNO LIC. SERGIO ALVAREZ MATA
 RÚBRICAS.
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
